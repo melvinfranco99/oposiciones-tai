@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAI de cero a experto</title>
+<link rel="stylesheet" href="./assets/css/site.css">
+<script type="module" src="./assets/js/app.js"></script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top">
+<button id="menu" aria-controls="sidebar" aria-expanded="false" aria-label="Abrir navegación">☰</button>
+<a class="brand" href="#/"><span aria-hidden="true">⌘</span> Estudio TAI</a>
+<div class="top-actions"><button id="search">⌕ Buscar <kbd>Ctrl K</kbd></button><button id="theme" aria-pressed="false"></button></div>
+</header>
+<div class="layout"><aside id="sidebar" aria-label="Navegación"></aside><main id="contenido" tabindex="-1"></main></div>
+<dialog id="search-dialog" aria-labelledby="search-title"><form method="dialog"><button class="close" aria-label="Cerrar buscador">×</button></form><h2 id="search-title">Buscar en el libro</h2><label>Palabras clave <input id="query" type="search" autocomplete="off"></label><p id="search-status" role="status"></p><div id="results"></div></dialog>
+</body></html>

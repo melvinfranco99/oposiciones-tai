@@ -1,0 +1,11 @@
+import { data, esc, route, progress, streak } from './core.js';
+export async function show(root,{bloques,nav}){
+  const stats=await data('estadisticas');
+  const next=bloques.flatMap(b=>b.capitulos).find(c=>c.disponible&&!progress.read[c.id]);
+  root.innerHTML=`
+  <section class="hero"><div><h1>TAI de cero a experto</h1><p>Prepara la oposición de Técnico Auxiliar de Informática del Estado con el temario, ejercicios interactivos y simulacros.</p><div class="row"><a class="button primary" href="${route('libro',next?.id||'intro-examen')}">${Object.keys(progress.read).length?'Continuar estudiando':'Empezar a estudiar'} →</a><a class="button" href="#/test">Practicar con un test</a></div></div><img src="./assets/images/hero.webp" alt="" width="780" height="580"></section>
+  <div class="grid stats">${[['capitulos','Capítulos publicados'],['preguntas','Preguntas de test'],['supuestos','Supuestos prácticos'],['diagramas','Diagramas']].map(([key,label])=>'<div class="panel stat"><strong>'+Number(stats[key]||0).toLocaleString('es-ES')+'</strong>'+label+'</div>').join('')}</div>
+  <h2>Los cuatro bloques del temario</h2><div class="grid">${bloques.filter(b=>/^b[1-4]$/.test(b.id)).map(b=>`<a class="card" href="${route('libro',b.capitulos[0].id)}" style="border-top:4px solid ${/^#[\da-f]{6}$/i.test(b.color)?b.color:'currentColor'}"><img src="./assets/images/${b.id}.webp" alt="" loading="lazy" width="420" height="200"><small>Bloque ${esc(b.numero)} · ${b.capitulos.length} temas</small><h3>${esc(b.titulo)}</h3></a>`).join('')}</div>
+  <div class="grid" style="margin-top:1rem"><section class="panel"><h2>Cómo es el examen</h2><p>El simulacro propone 80 preguntas de temario y 20 de un supuesto práctico elegido entre dos opciones. Tienes 120 minutos y cada error resta un tercio de acierto.</p><a href="#/libro/intro-examen">Guía del examen y del estudio →</a></section><section class="panel"><h2>Tu progreso</h2><p>${Object.keys(progress.read).length} capítulos leídos · ${streak()} días de racha</p><a href="#/progreso">Ver mi progreso →</a></section></div>
+  <h2>Herramientas de estudio</h2><div class="grid">${nav.slice(2).map(([path,label])=>`<a class="card" href="${route(path)}">${esc(label)} →</a>`).join('')}</div>`;
+}
