@@ -204,6 +204,7 @@ if (!CHECK_ONLY && errores.length === 0) {
   copiarDir(path.join(ROOT, 'web'), OUT);
   copiarDir(path.join(ROOT, 'libro'), path.join(OUT, 'libro'));
   copiarDir(path.join(ROOT, 'datos'), path.join(OUT, 'data'));
+  if (fs.existsSync(path.join(ROOT, 'pdf'))) copiarDir(path.join(ROOT, 'pdf'), path.join(OUT, 'pdf'));
   const w = (n, d) => fs.writeFileSync(path.join(OUT, 'data', n), JSON.stringify(d));
   fs.mkdirSync(path.join(OUT, 'data'), { recursive: true });
   w('indice.json', indice);

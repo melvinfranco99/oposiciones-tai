@@ -3,6 +3,7 @@
 Libro completo y web interactiva para preparar la oposición de **Técnico Auxiliar de Informática (TAI)** de la Administración General del Estado (programa de la convocatoria BOE-A-2026-24839).
 
 - 📖 **Libro** en Markdown: carpeta [`libro/`](libro/) (se lee directamente en GitHub, con diagramas, tablas y tests de autoevaluación con solución).
+- 📕 **PDF** del libro completo (≈630 páginas, con índice, diagramas y soluciones al final de cada tema): [descargar](https://melvinfranco99.github.io/oposiciones-tai/pdf/TAI-de-cero-a-experto.pdf) · también en [`pdf/`](pdf/).
 - 🌐 **Web**: https://melvinfranco99.github.io/oposiciones-tai/ con el libro, tests, simulacros con la puntuación real del examen, supuestos prácticos, videolecciones narradas, laboratorios interactivos (SQL, terminal, Git, redes, permisos, RAID, criptografía…), flashcards y seguimiento del progreso. Incluye modo claro y oscuro.
 
 ## En cifras
@@ -24,6 +25,7 @@ Libro completo y web interactiva para preparar la oposición de **Técnico Auxil
 | `libro/` | Temario (introducción, bloques I-IV, supuestos y anexos) e índice `indice.json` |
 | `web/` | Aplicación web estática (HTML, CSS y JavaScript sin dependencias de compilación) |
 | `datos/` | Videolecciones (`videos.json`) |
+| `pdf/` | Libro completo en PDF (se regenera con `node scripts/pdf.mjs`) |
 | `scripts/build.mjs` | Genera `_site/` (web + libro + JSON de preguntas, búsqueda y estadísticas) |
 
 ## Uso local
@@ -32,6 +34,7 @@ Libro completo y web interactiva para preparar la oposición de **Técnico Auxil
 node scripts/build.mjs --check   # valida el formato de las preguntas
 node scripts/build.mjs           # genera _site/
 python3 -m http.server -d _site 8000
+node scripts/pdf.mjs            # regenera pdf/TAI-de-cero-a-experto.pdf (necesita Chrome)
 ```
 
 La web se publica automáticamente en GitHub Pages con cada `push` a `main` (`.github/workflows/pages.yml`).
