@@ -199,7 +199,7 @@ console.log('Estadísticas:', JSON.stringify(stats));
 
 if (errores.length) process.exitCode = 1;
 
-if (!CHECK_ONLY) {
+if (!CHECK_ONLY && errores.length === 0) {
   fs.rmSync(OUT, { recursive: true, force: true });
   copiarDir(path.join(ROOT, 'web'), OUT);
   copiarDir(path.join(ROOT, 'libro'), path.join(OUT, 'libro'));

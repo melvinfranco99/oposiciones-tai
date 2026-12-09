@@ -24,7 +24,7 @@ function toggleMenu(open){
 menu.onclick=()=>toggleMenu(!side.classList.contains('open'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&side.classList.contains('open')){toggleMenu(false);menu.focus();}});
 $('.skip').onclick=e=>{e.preventDefault();main.focus();};
-const index=data('indice');
+const safeDecode=s=>{try{return decodeURIComponent(s);}catch{return '';}};
 let controller;
 async function render(){
   const initial=!controller;
@@ -34,8 +34,8 @@ async function render(){
   content.innerHTML='<p role="status">Cargando…</p>';
   toggleMenu(false);
   try{
-    const [page='',id,anchor]=location.hash.slice(2).split('/').map(decodeURIComponent);
-    const {bloques}=await index;
+    const [page='',id,anchor]=location.hash.slice(2).split('/').map(safeDecode);
+    const {bloques}=await data('indice');
     if(signal.aborted)return;
     const expanded=new Set([...side.querySelectorAll('details[open]')].map(d=>d.dataset.block));
     side.innerHTML='<nav aria-label="Secciones">'+nav.map(([key,label])=>'<a class="nav-link" '+(key===page?'aria-current="page"':'')+' href="'+route(key)+'">'+label+'</a>').join('')+'</nav><nav aria-label="Índice del libro"><p class="nav-heading">Temario</p>'+bloques.map(b=>'<details data-block="'+esc(b.id)+'" '+(expanded.has(b.id)||b.capitulos.some(c=>c.id===id)?'open':'')+'><summary>'+esc(b.titulo)+'</summary>'+b.capitulos.map(c=>'<a class="nav-link" '+(id===c.id&&page==='libro'?'aria-current="page"':'')+' href="'+route('libro',c.id)+'">'+esc(c.titulo)+(c.disponible?'':' <small> · Próximamente</small>')+'</a>').join('')+'</details>').join('')+'</nav>';

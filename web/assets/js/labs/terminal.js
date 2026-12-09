@@ -116,7 +116,7 @@ export function show(root){
     ['Crea el directorio practica en tu carpeta personal.',()=>sh.fs.get(home+'practica')?.dir],
     ['Crea informe.txt en tu carpeta personal y escribe la línea TAI.',()=>sh.fs.get(home+'informe.txt')?.text==='TAI\n'],
     ['Da a notas.txt permisos 640.',()=>sh.fs.get(home+'notas.txt')?.mode===0o640],
-    ['Copia notas.txt a notas.bak en tu carpeta personal.',()=>sh.fs.get(home+'notas.bak')?.text===sh.fs.get(home+'notas.txt')?.text],
+    ['Copia notas.txt a notas.bak en tu carpeta personal.',()=>{const a=sh.fs.get(home+'notas.bak'),b=sh.fs.get(home+'notas.txt');return !!a&&!!b&&!a.dir&&!b.dir&&a.text===b.text;}],
     ['Sitúate en /tmp.',()=>sh.cwd()==='/tmp']
   ];
   root.innerHTML=`<section class="panel"><p>Escribe <code>man</code> para ver los comandos. Usa ↑ y ↓ para recuperar comandos.</p><pre class="terminal" role="log" tabindex="0">Linux TAI · terminal simulada</pre><form class="row"><label>Comando <input autocomplete="off" spellcheck="false" required></label><button class="primary">Ejecutar</button></form></section><section class="panel"><h2>Retos guiados</h2><label>Ejercicio <select>${opts(tasks.map(([text],i)=>[i,text]))}</select></label><div class="row"><button id="verify">Comprobar</button><button id="random">Otro reto</button></div><p role="status"></p></section>`;
