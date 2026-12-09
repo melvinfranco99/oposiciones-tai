@@ -1,0 +1,18 @@
+[
+  {
+    "id": "v-binario",
+    "titulo": "Sistemas de numeración: binario, octal y hexadecimal",
+    "capitulo": "b2-t01",
+    "nivel": "Básico",
+    "descripcion": "Aprende a convertir entre bases 2, 8, 10 y 16 con el método de las divisiones y el de los pesos.",
+    "escenas": [
+      { "titulo": "Sistemas de numeración", "narracion": "Bienvenido. En esta lección vas a aprender a convertir números entre binario, octal, decimal y hexadecimal. Es una pregunta fija en el examen.", "visual": { "tipo": "titulo", "texto": "Sistemas de numeración", "subtitulo": "Binario · Octal · Decimal · Hexadecimal" } },
+      { "titulo": "Sistemas posicionales", "narracion": "Todos son sistemas posicionales: cada cifra vale su valor multiplicado por la base elevada a su posición. La posición cero es la de la derecha.", "visual": { "tipo": "tabla", "cabecera": ["Sistema", "Base", "Dígitos"], "filas": [["Binario", "2", "0 1"], ["Octal", "8", "0 – 7"], ["Decimal", "10", "0 – 9"], ["Hexadecimal", "16", "0 – 9, A – F"]] } },
+      { "titulo": "De binario a decimal", "narracion": "Para pasar uno cero uno uno en binario a decimal, multiplicamos cada bit por su peso y sumamos: ocho más cero más dos más uno, once.", "visual": { "tipo": "pasos", "pasos": [ { "etiqueta": "Número", "valor": "1011₂" }, { "etiqueta": "Pesos", "valor": "8 · 4 · 2 · 1" }, { "etiqueta": "Productos", "valor": "1·8 + 0·4 + 1·2 + 1·1" }, { "etiqueta": "Resultado", "valor": "11₁₀" } ] } },
+      { "titulo": "De decimal a binario", "narracion": "Para pasar de decimal a binario dividimos entre dos sucesivamente y leemos los restos de abajo arriba. Trece entre dos es seis, resto uno. Seis entre dos es tres, resto cero. Tres entre dos es uno, resto uno. Y queda uno. Leemos: uno uno cero uno.", "visual": { "tipo": "pasos", "pasos": [ { "etiqueta": "13 ÷ 2", "valor": "6, resto 1" }, { "etiqueta": "6 ÷ 2", "valor": "3, resto 0" }, { "etiqueta": "3 ÷ 2", "valor": "1, resto 1" }, { "etiqueta": "1 ÷ 2", "valor": "0, resto 1" }, { "etiqueta": "Lectura de abajo arriba", "valor": "1101₂" } ] } },
+      { "titulo": "El atajo hexadecimal", "narracion": "El truco más útil: cada cifra hexadecimal equivale exactamente a cuatro bits, y cada cifra octal a tres bits. Así se convierte agrupando, sin hacer divisiones.", "visual": { "tipo": "comparacion", "izquierda": { "titulo": "Hexadecimal: grupos de 4 bits", "items": ["1010 1111₂", "A F", "= AF₁₆"] }, "derecha": { "titulo": "Octal: grupos de 3 bits", "items": ["010 101 111₂", "2 5 7", "= 257₈"] } } },
+      { "titulo": "Comprueba lo aprendido", "narracion": "Ahora tú. ¿Cuánto vale el hexadecimal uno A en decimal?", "visual": { "tipo": "pregunta", "enunciado": "¿Cuánto vale 1A₁₆ en decimal?", "opciones": ["16", "26", "110", "1010"], "correcta": 1, "explicacion": "1·16 + A·1 = 16 + 10 = 26." } },
+      { "titulo": "Resumen", "narracion": "Recuerda: de cualquier base a decimal, multiplica por los pesos y suma. De decimal a otra base, divide sucesivamente. Y entre binario, octal y hexadecimal, agrupa en bloques de tres o cuatro bits.", "visual": { "tipo": "destacado", "icono": "🎯", "texto": "A decimal: suma de pesos · Desde decimal: divisiones sucesivas · Binario ↔ hex: grupos de 4 bits · Binario ↔ octal: grupos de 3 bits" } }
+    ]
+  }
+]

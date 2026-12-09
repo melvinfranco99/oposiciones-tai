@@ -1,0 +1,106 @@
+{
+  "titulo": "TAI de cero a experto",
+  "subtitulo": "Libro completo para la oposición de Técnico Auxiliar de Informática de la Administración del Estado",
+  "convocatoria": "Programa del turno libre según la convocatoria publicada en el BOE de 26/11/2026 (BOE-A-2026-24839, Anexo V)",
+  "bloques": [
+    {
+      "id": "b0",
+      "numero": 0,
+      "titulo": "Antes de empezar",
+      "color": "#64748b",
+      "capitulos": [
+        { "id": "intro-examen", "archivo": "00-introduccion/01-el-examen-y-como-estudiar.md", "titulo": "El examen TAI y cómo preparártelo" }
+      ]
+    },
+    {
+      "id": "b1",
+      "numero": 1,
+      "titulo": "Organización del Estado y Administración electrónica",
+      "color": "#dc2626",
+      "capitulos": [
+        { "id": "b1-t01", "archivo": "bloque-1/t01-constitucion-y-corona.md", "titulo": "Tema 1. La Constitución Española de 1978 y la Corona" },
+        { "id": "b1-t02", "archivo": "bloque-1/t02-cortes-tc-defensor.md", "titulo": "Tema 2. Cortes Generales, Tribunal Constitucional y Defensor del Pueblo" },
+        { "id": "b1-t03", "archivo": "bloque-1/t03-gobierno.md", "titulo": "Tema 3. El Gobierno" },
+        { "id": "b1-t04", "archivo": "bloque-1/t04-trebep-transparencia-agenda2030.md", "titulo": "Tema 4. Empleo público (TREBEP), transparencia y Agenda 2030" },
+        { "id": "b1-t05", "archivo": "bloque-1/t05-igualdad-violencia-lgtbi-discapacidad.md", "titulo": "Tema 5. Igualdad, violencia de género, LGTBI, discapacidad y dependencia" },
+        { "id": "b1-t06", "archivo": "bloque-1/t06-sociedad-informacion-firma-dnie.md", "titulo": "Tema 6. Sociedad de la información, identidad y firma electrónica, DNIe" },
+        { "id": "b1-t07", "archivo": "bloque-1/t07-proteccion-datos-ia.md", "titulo": "Tema 7. Protección de datos, derechos digitales y Reglamento europeo de IA" },
+        { "id": "b1-t08", "archivo": "bloque-1/t08-administracion-electronica-ens-eni.md", "titulo": "Tema 8. Procedimiento electrónico, ENS, ENI y guías CCN-STIC" },
+        { "id": "b1-t09", "archivo": "bloque-1/t09-sedes-identificacion-servicios-comunes.md", "titulo": "Tema 9. Sedes electrónicas, identificación y servicios comunes" }
+      ]
+    },
+    {
+      "id": "b2",
+      "numero": 2,
+      "titulo": "Tecnología básica",
+      "color": "#2563eb",
+      "capitulos": [
+        { "id": "b2-t01", "archivo": "bloque-2/t01-informatica-basica-arquitectura.md", "titulo": "Tema 1. Informática básica y arquitectura de ordenadores" },
+        { "id": "b2-t02", "archivo": "bloque-2/t02-perifericos.md", "titulo": "Tema 2. Periféricos, almacenamiento, impresión y videoconferencia" },
+        { "id": "b2-t03", "archivo": "bloque-2/t03-estructuras-datos-algoritmos.md", "titulo": "Tema 3. Estructuras de datos, ficheros, algoritmos y formatos" },
+        { "id": "b2-t04", "archivo": "bloque-2/t04-sistemas-operativos.md", "titulo": "Tema 4. Sistemas operativos: Windows, Unix/Linux y móviles" },
+        { "id": "b2-t05", "archivo": "bloque-2/t05-sgbd-relacional-oo-nosql.md", "titulo": "Tema 5. Sistemas gestores de bases de datos: relacionales, OO y NoSQL" },
+        { "id": "b2-t06", "archivo": "bloque-2/t06-ia-business-intelligence.md", "titulo": "Tema 6. Inteligencia artificial, Business Intelligence, OLTP y OLAP" }
+      ]
+    },
+    {
+      "id": "b3",
+      "numero": 3,
+      "titulo": "Desarrollo de sistemas",
+      "color": "#16a34a",
+      "capitulos": [
+        { "id": "b3-t01", "archivo": "bloque-3/t01-modelado-datos-normalizacion.md", "titulo": "Tema 1. Modelado de datos, diseño de BD y normalización" },
+        { "id": "b3-t02", "archivo": "bloque-3/t02-programacion.md", "titulo": "Tema 2. Lenguajes de programación y fundamentos" },
+        { "id": "b3-t03", "archivo": "bloque-3/t03-sql.md", "titulo": "Tema 3. SQL, procedimientos almacenados y disparadores" },
+        { "id": "b3-t04", "archivo": "bloque-3/t04-poo-patrones-uml.md", "titulo": "Tema 4. Orientación a objetos, patrones de diseño y UML" },
+        { "id": "b3-t05", "archivo": "bloque-3/t05-jakarta-ee-dotnet.md", "titulo": "Tema 5. Jakarta EE y .NET" },
+        { "id": "b3-t06", "archivo": "bloque-3/t06-arquitecturas-servicios-web.md", "titulo": "Tema 6. Arquitecturas cliente/servidor, multicapa y servicios web" },
+        { "id": "b3-t07", "archivo": "bloque-3/t07-aplicaciones-web-html-xml.md", "titulo": "Tema 7. Aplicaciones web, HTML, XML, navegadores y scripting" },
+        { "id": "b3-t08", "archivo": "bloque-3/t08-accesibilidad-usabilidad-seguridad-desarrollo.md", "titulo": "Tema 8. Accesibilidad, usabilidad y seguridad en el desarrollo" },
+        { "id": "b3-t09", "archivo": "bloque-3/t09-metodologias-ci-pruebas-git.md", "titulo": "Tema 9. Metodologías, integración continua, pruebas y control de versiones" }
+      ]
+    },
+    {
+      "id": "b4",
+      "numero": 4,
+      "titulo": "Sistemas y comunicaciones",
+      "color": "#9333ea",
+      "capitulos": [
+        { "id": "b4-t01", "archivo": "bloque-4/t01-administracion-so.md", "titulo": "Tema 1. Administración del sistema operativo y software de base" },
+        { "id": "b4-t02", "archivo": "bloque-4/t02-admin-bd-almacenamiento-backup-virtualizacion.md", "titulo": "Tema 2. Administración de BD, almacenamiento, backup y virtualización" },
+        { "id": "b4-t03", "archivo": "bloque-4/t03-correo-contenedores-cloud.md", "titulo": "Tema 3. Correo electrónico, contenedores, microservicios y cloud" },
+        { "id": "b4-t04", "archivo": "bloque-4/t04-administracion-lan.md", "titulo": "Tema 4. Administración de redes de área local" },
+        { "id": "b4-t05", "archivo": "bloque-4/t05-seguridad-sistemas-informacion.md", "titulo": "Tema 5. Seguridad de los sistemas de información, criptografía y CPD" },
+        { "id": "b4-t06", "archivo": "bloque-4/t06-comunicaciones.md", "titulo": "Tema 6. Comunicaciones: medios, conmutación, móviles e inalámbricas" },
+        { "id": "b4-t07", "archivo": "bloque-4/t07-tcpip-osi.md", "titulo": "Tema 7. Modelos OSI y TCP/IP, direccionamiento IP y protocolos" },
+        { "id": "b4-t08", "archivo": "bloque-4/t08-internet-http-tls.md", "titulo": "Tema 8. Internet, HTTP, HTTPS y TLS" },
+        { "id": "b4-t09", "archivo": "bloque-4/t09-seguridad-redes-vpn.md", "titulo": "Tema 9. Seguridad en redes, perímetro, VPN y puesto de usuario" },
+        { "id": "b4-t10", "archivo": "bloque-4/t10-redes-locales.md", "titulo": "Tema 10. Redes locales: topologías, acceso al medio y dispositivos" }
+      ]
+    },
+    {
+      "id": "bs",
+      "numero": 5,
+      "titulo": "Supuestos prácticos",
+      "color": "#ea580c",
+      "capitulos": [
+        { "id": "sp-01", "archivo": "supuestos/sp01-desarrollo-gestion-expedientes.md", "titulo": "Supuesto 1 (Bloques II + III). Aplicación de gestión de expedientes" },
+        { "id": "sp-02", "archivo": "supuestos/sp02-desarrollo-portal-citas.md", "titulo": "Supuesto 2 (Bloques II + III). Portal web de cita previa" },
+        { "id": "sp-03", "archivo": "supuestos/sp03-sistemas-red-oficina.md", "titulo": "Supuesto 3 (Bloques II + IV). Red y sistemas de una oficina ministerial" },
+        { "id": "sp-04", "archivo": "supuestos/sp04-sistemas-cpd-seguridad.md", "titulo": "Supuesto 4 (Bloques II + IV). CPD, copias de seguridad e incidente de seguridad" }
+      ]
+    },
+    {
+      "id": "ba",
+      "numero": 6,
+      "titulo": "Anexos",
+      "color": "#0891b2",
+      "capitulos": [
+        { "id": "an-leyes", "archivo": "anexos/a1-chuleta-de-leyes.md", "titulo": "Anexo A. Chuleta de leyes, plazos y números" },
+        { "id": "an-comandos", "archivo": "anexos/a2-chuleta-de-comandos-y-puertos.md", "titulo": "Anexo B. Chuleta de comandos, puertos y siglas" },
+        { "id": "an-glosario", "archivo": "anexos/a3-glosario.md", "titulo": "Anexo C. Glosario de la A a la Z" },
+        { "id": "an-plan", "archivo": "anexos/a4-plan-de-estudio.md", "titulo": "Anexo D. Plan de estudio de 6 meses" }
+      ]
+    }
+  ]
+}

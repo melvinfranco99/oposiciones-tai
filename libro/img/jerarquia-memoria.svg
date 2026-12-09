@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 430" font-family="Inter, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="t d">
+  <title id="t">Jerarquía de memoria</title>
+  <desc id="d">Pirámide: en la cima registros, después caché, RAM, SSD, HDD y cintas o nube. Hacia arriba aumenta la velocidad y el coste por byte; hacia abajo aumenta la capacidad.</desc>
+  <rect x="0" y="0" width="760" height="430" rx="18" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="300" y="32" text-anchor="middle" font-size="20" font-weight="700" fill="#0f172a">Jerarquía de memoria</text>
+  <polygon points="300,50 340,100 260,100" fill="#dc2626"/>
+  <text x="300" y="92" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Reg.</text>
+  <polygon points="258,103 342,103 390,160 210,160" fill="#ea580c"/>
+  <text x="300" y="138" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">Caché L1 · L2 · L3</text>
+  <polygon points="208,163 392,163 440,220 160,220" fill="#d97706"/>
+  <text x="300" y="198" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">RAM (DRAM)</text>
+  <polygon points="158,223 442,223 490,280 110,280" fill="#16a34a"/>
+  <text x="300" y="258" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">SSD (NVMe / SATA)</text>
+  <polygon points="108,283 492,283 540,340 60,340" fill="#2563eb"/>
+  <text x="300" y="318" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Disco duro (HDD)</text>
+  <polygon points="58,343 542,343 590,400 10,400" fill="#7c3aed"/>
+  <text x="300" y="378" text-anchor="middle" font-size="15" font-weight="700" fill="#fff">Cinta (LTO) · Almacenamiento en la nube</text>
+  <g font-size="13" fill="#0f172a">
+    <text x="610" y="80" font-weight="700">Tiempo de acceso</text>
+    <text x="610" y="100">&lt; 1 ns</text>
+    <text x="610" y="138">1 – 40 ns</text>
+    <text x="610" y="198">≈ 60 – 100 ns</text>
+    <text x="610" y="258">≈ 20 – 100 µs</text>
+    <text x="610" y="318">≈ 5 – 10 ms</text>
+    <text x="610" y="378">segundos – minutos</text>
+  </g>
+  <g font-size="12" fill="#334155">
+    <text x="20" y="70">▲ Más rápida</text>
+    <text x="20" y="88">▲ Más cara por byte</text>
+    <text x="20" y="420">▼ Más capacidad · más barata · más lenta</text>
+  </g>
+</svg>
