@@ -129,12 +129,12 @@ function secciones(md, capitulo, tituloCap) {
 }
 
 // ---------- flashcards desde el glosario y chuleta de leyes ----------
-function parsearFlashcards(md, origen) {
+function parsearFlashcards(md, origen, fuente = origen) {
   const res = [];
   const re = /^[-*]\s+\*\*(.+?)\*\*\s*[:—–-]\s+(.+)$/gm;
   let m;
   while ((m = re.exec(md))) {
-    res.push({ frente: m[1].trim(), reverso: m[2].trim(), origen });
+    res.push({ frente: m[1].trim(), reverso: m[2].trim(), origen, fuente });
   }
   return res;
 }
@@ -185,7 +185,7 @@ for (const bloque of indice.bloques) {
       preguntas.push(...ps);
       stats.preguntas += ps.length;
     }
-    if (bloque.id === 'ba') flashcards.push(...parsearFlashcards(md, cap.id));
+    if (bloque.id === 'ba') flashcards.push(...parsearFlashcards(md, cap.id, cap.titulo));
     busqueda.push(...secciones(md, cap.id, cap.titulo));
   }
 }

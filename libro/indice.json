@@ -96,10 +96,10 @@
       "titulo": "Anexos",
       "color": "#0891b2",
       "capitulos": [
-        { "id": "an-leyes", "archivo": "anexos/a1-chuleta-de-leyes.md", "titulo": "Anexo A. Chuleta de leyes, plazos y números" },
-        { "id": "an-comandos", "archivo": "anexos/a2-chuleta-de-comandos-y-puertos.md", "titulo": "Anexo B. Chuleta de comandos, puertos y siglas" },
-        { "id": "an-glosario", "archivo": "anexos/a3-glosario.md", "titulo": "Anexo C. Glosario de la A a la Z" },
-        { "id": "an-plan", "archivo": "anexos/a4-plan-de-estudio.md", "titulo": "Anexo D. Plan de estudio de 6 meses" }
+        { "id": "an-leyes", "archivo": "anexos/a1-chuleta-de-leyes.md", "titulo": "Anexo 1. Chuleta de leyes, plazos y cifras" },
+        { "id": "an-comandos", "archivo": "anexos/a2-chuleta-de-comandos-y-puertos.md", "titulo": "Anexo 2. Chuleta de comandos, puertos y cifras técnicas" },
+        { "id": "an-glosario", "archivo": "anexos/a3-glosario.md", "titulo": "Anexo 3. Glosario de términos y siglas" },
+        { "id": "an-plan", "archivo": "anexos/a4-plan-de-estudio.md", "titulo": "Anexo 4. Plan de estudio y estrategia para el examen" }
       ]
     }
   ]

@@ -1,18 +1,1923 @@
 [
-  {
-    "id": "v-binario",
-    "titulo": "Sistemas de numeración: binario, octal y hexadecimal",
-    "capitulo": "b2-t01",
-    "nivel": "Básico",
-    "descripcion": "Aprende a convertir entre bases 2, 8, 10 y 16 con el método de las divisiones y el de los pesos.",
-    "escenas": [
-      { "titulo": "Sistemas de numeración", "narracion": "Bienvenido. En esta lección vas a aprender a convertir números entre binario, octal, decimal y hexadecimal. Es una pregunta fija en el examen.", "visual": { "tipo": "titulo", "texto": "Sistemas de numeración", "subtitulo": "Binario · Octal · Decimal · Hexadecimal" } },
-      { "titulo": "Sistemas posicionales", "narracion": "Todos son sistemas posicionales: cada cifra vale su valor multiplicado por la base elevada a su posición. La posición cero es la de la derecha.", "visual": { "tipo": "tabla", "cabecera": ["Sistema", "Base", "Dígitos"], "filas": [["Binario", "2", "0 1"], ["Octal", "8", "0 – 7"], ["Decimal", "10", "0 – 9"], ["Hexadecimal", "16", "0 – 9, A – F"]] } },
-      { "titulo": "De binario a decimal", "narracion": "Para pasar uno cero uno uno en binario a decimal, multiplicamos cada bit por su peso y sumamos: ocho más cero más dos más uno, once.", "visual": { "tipo": "pasos", "pasos": [ { "etiqueta": "Número", "valor": "1011₂" }, { "etiqueta": "Pesos", "valor": "8 · 4 · 2 · 1" }, { "etiqueta": "Productos", "valor": "1·8 + 0·4 + 1·2 + 1·1" }, { "etiqueta": "Resultado", "valor": "11₁₀" } ] } },
-      { "titulo": "De decimal a binario", "narracion": "Para pasar de decimal a binario dividimos entre dos sucesivamente y leemos los restos de abajo arriba. Trece entre dos es seis, resto uno. Seis entre dos es tres, resto cero. Tres entre dos es uno, resto uno. Y queda uno. Leemos: uno uno cero uno.", "visual": { "tipo": "pasos", "pasos": [ { "etiqueta": "13 ÷ 2", "valor": "6, resto 1" }, { "etiqueta": "6 ÷ 2", "valor": "3, resto 0" }, { "etiqueta": "3 ÷ 2", "valor": "1, resto 1" }, { "etiqueta": "1 ÷ 2", "valor": "0, resto 1" }, { "etiqueta": "Lectura de abajo arriba", "valor": "1101₂" } ] } },
-      { "titulo": "El atajo hexadecimal", "narracion": "El truco más útil: cada cifra hexadecimal equivale exactamente a cuatro bits, y cada cifra octal a tres bits. Así se convierte agrupando, sin hacer divisiones.", "visual": { "tipo": "comparacion", "izquierda": { "titulo": "Hexadecimal: grupos de 4 bits", "items": ["1010 1111₂", "A F", "= AF₁₆"] }, "derecha": { "titulo": "Octal: grupos de 3 bits", "items": ["010 101 111₂", "2 5 7", "= 257₈"] } } },
-      { "titulo": "Comprueba lo aprendido", "narracion": "Ahora tú. ¿Cuánto vale el hexadecimal uno A en decimal?", "visual": { "tipo": "pregunta", "enunciado": "¿Cuánto vale 1A₁₆ en decimal?", "opciones": ["16", "26", "110", "1010"], "correcta": 1, "explicacion": "1·16 + A·1 = 16 + 10 = 26." } },
-      { "titulo": "Resumen", "narracion": "Recuerda: de cualquier base a decimal, multiplica por los pesos y suma. De decimal a otra base, divide sucesivamente. Y entre binario, octal y hexadecimal, agrupa en bloques de tres o cuatro bits.", "visual": { "tipo": "destacado", "icono": "🎯", "texto": "A decimal: suma de pesos · Desde decimal: divisiones sucesivas · Binario ↔ hex: grupos de 4 bits · Binario ↔ octal: grupos de 3 bits" } }
-    ]
-  }
+ {
+  "id": "v-binario",
+  "titulo": "Sistemas de numeración: binario, octal y hexadecimal",
+  "capitulo": "b2-t01",
+  "nivel": "Básico",
+  "descripcion": "Aprende a convertir entre bases 2, 8, 10 y 16 con el método de las divisiones y el de los pesos.",
+  "escenas": [
+   {
+    "titulo": "Sistemas de numeración",
+    "narracion": "Bienvenido. En esta lección vas a aprender a convertir números entre binario, octal, decimal y hexadecimal. Es una pregunta fija en el examen.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Sistemas de numeración",
+     "subtitulo": "Binario · Octal · Decimal · Hexadecimal"
+    }
+   },
+   {
+    "titulo": "Sistemas posicionales",
+    "narracion": "Todos son sistemas posicionales: cada cifra vale su valor multiplicado por la base elevada a su posición. La posición cero es la de la derecha.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Sistema",
+      "Base",
+      "Dígitos"
+     ],
+     "filas": [
+      [
+       "Binario",
+       "2",
+       "0 1"
+      ],
+      [
+       "Octal",
+       "8",
+       "0 – 7"
+      ],
+      [
+       "Decimal",
+       "10",
+       "0 – 9"
+      ],
+      [
+       "Hexadecimal",
+       "16",
+       "0 – 9, A – F"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "De binario a decimal",
+    "narracion": "Para pasar uno cero uno uno en binario a decimal, multiplicamos cada bit por su peso y sumamos: ocho más cero más dos más uno, once.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Número",
+       "valor": "1011₂"
+      },
+      {
+       "etiqueta": "Pesos",
+       "valor": "8 · 4 · 2 · 1"
+      },
+      {
+       "etiqueta": "Productos",
+       "valor": "1·8 + 0·4 + 1·2 + 1·1"
+      },
+      {
+       "etiqueta": "Resultado",
+       "valor": "11₁₀"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "De decimal a binario",
+    "narracion": "Para pasar de decimal a binario dividimos entre dos sucesivamente y leemos los restos de abajo arriba. Trece entre dos es seis, resto uno. Seis entre dos es tres, resto cero. Tres entre dos es uno, resto uno. Y queda uno. Leemos: uno uno cero uno.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "13 ÷ 2",
+       "valor": "6, resto 1"
+      },
+      {
+       "etiqueta": "6 ÷ 2",
+       "valor": "3, resto 0"
+      },
+      {
+       "etiqueta": "3 ÷ 2",
+       "valor": "1, resto 1"
+      },
+      {
+       "etiqueta": "1 ÷ 2",
+       "valor": "0, resto 1"
+      },
+      {
+       "etiqueta": "Lectura de abajo arriba",
+       "valor": "1101₂"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "El atajo hexadecimal",
+    "narracion": "El truco más útil: cada cifra hexadecimal equivale exactamente a cuatro bits, y cada cifra octal a tres bits. Así se convierte agrupando, sin hacer divisiones.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "Hexadecimal: grupos de 4 bits",
+      "items": [
+       "1010 1111₂",
+       "A F",
+       "= AF₁₆"
+      ]
+     },
+     "derecha": {
+      "titulo": "Octal: grupos de 3 bits",
+      "items": [
+       "010 101 111₂",
+       "2 5 7",
+       "= 257₈"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "Comprueba lo aprendido",
+    "narracion": "Ahora tú. ¿Cuánto vale el hexadecimal uno A en decimal?",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿Cuánto vale 1A₁₆ en decimal?",
+     "opciones": [
+      "16",
+      "26",
+      "110",
+      "1010"
+     ],
+     "correcta": 1,
+     "explicacion": "1·16 + A·1 = 16 + 10 = 26."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Recuerda: de cualquier base a decimal, multiplica por los pesos y suma. De decimal a otra base, divide sucesivamente. Y entre binario, octal y hexadecimal, agrupa en bloques de tres o cuatro bits.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "A decimal: suma de pesos · Desde decimal: divisiones sucesivas · Binario ↔ hex: grupos de 4 bits · Binario ↔ octal: grupos de 3 bits"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-subnetting",
+  "titulo": "Cálculo de subredes IPv4 paso a paso",
+  "capitulo": "b4-t07",
+  "nivel": "Intermedio",
+  "descripcion": "Calcula red, difusión, rango de hosts y máscara a partir de una dirección con prefijo. La pregunta más repetida del Bloque IV.",
+  "escenas": [
+   {
+    "titulo": "Subredes IPv4",
+    "narracion": "En esta lección aprenderás a calcular subredes sin errores. Cae casi seguro en el test y en el supuesto de sistemas.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Cálculo de subredes",
+     "subtitulo": "Red · Difusión · Hosts · Máscara"
+    }
+   },
+   {
+    "titulo": "La máscara",
+    "narracion": "Una dirección IPv4 tiene treinta y dos bits. La máscara indica cuántos son de red. Con barra veinticuatro, los primeros veinticuatro bits son de red y los ocho últimos de host.",
+    "visual": {
+     "tipo": "codigo",
+     "lenguaje": "text",
+     "codigo": "IP:      192.168.10.57  = 11000000.10101000.00001010.00111001\nMáscara: 255.255.255.0  = 11111111.11111111.11111111.00000000  (/24)\nRed:     192.168.10.0"
+    }
+   },
+   {
+    "titulo": "Las tres fórmulas",
+    "narracion": "Solo necesitas tres fórmulas. Hosts útiles: dos elevado a los bits de host, menos dos. Subredes: dos elevado a los bits prestados. Y el salto entre subredes: doscientos cincuenta y seis menos el octeto interesante de la máscara.",
+    "visual": {
+     "tipo": "lista",
+     "items": [
+      "Hosts útiles = 2^h − 2",
+      "Subredes = 2^s",
+      "Bloque = 256 − octeto de la máscara"
+     ]
+    }
+   },
+   {
+    "titulo": "La tabla que debes memorizar",
+    "narracion": "Memoriza esta tabla. Barra veinticinco da ciento veintiséis hosts; barra veintiséis, sesenta y dos; barra veintisiete, treinta; barra veintiocho, catorce; barra veintinueve, seis; y barra treinta, dos.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Prefijo",
+      "Máscara",
+      "Hosts",
+      "Bloque"
+     ],
+     "filas": [
+      [
+       "/24",
+       "255.255.255.0",
+       "254",
+       "256"
+      ],
+      [
+       "/25",
+       ".128",
+       "126",
+       "128"
+      ],
+      [
+       "/26",
+       ".192",
+       "62",
+       "64"
+      ],
+      [
+       "/27",
+       ".224",
+       "30",
+       "32"
+      ],
+      [
+       "/28",
+       ".240",
+       "14",
+       "16"
+      ],
+      [
+       "/29",
+       ".248",
+       "6",
+       "8"
+      ],
+      [
+       "/30",
+       ".252",
+       "2",
+       "4"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Ejemplo resuelto",
+    "narracion": "Analicemos ciento noventa y dos, ciento sesenta y ocho, diez, setenta y cinco, barra veintiséis. La máscara acaba en ciento noventa y dos, así que el bloque es sesenta y cuatro. Las subredes empiezan en cero, sesenta y cuatro, ciento veintiocho y ciento noventa y dos. El setenta y cinco cae en la de sesenta y cuatro.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Máscara /26",
+       "valor": "255.255.255.192"
+      },
+      {
+       "etiqueta": "Bloque",
+       "valor": "256 − 192 = 64"
+      },
+      {
+       "etiqueta": "Red",
+       "valor": "192.168.10.64"
+      },
+      {
+       "etiqueta": "Hosts",
+       "valor": ".65 – .126"
+      },
+      {
+       "etiqueta": "Difusión",
+       "valor": "192.168.10.127"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Elegir máscara por número de equipos",
+    "narracion": "Si necesitas cien equipos, busca el menor número de bits de host que los cubra. Con seis bits solo hay sesenta y dos. Con siete hay ciento veintiséis. Por tanto, barra veinticinco.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Necesito",
+       "valor": "100 hosts"
+      },
+      {
+       "etiqueta": "h = 6",
+       "valor": "2⁶ − 2 = 62 ✗"
+      },
+      {
+       "etiqueta": "h = 7",
+       "valor": "2⁷ − 2 = 126 ✓"
+      },
+      {
+       "etiqueta": "Prefijo",
+       "valor": "32 − 7 = /25"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Ahora tú.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿Cuál es la dirección de difusión de 10.1.1.32/28?",
+     "opciones": [
+      "10.1.1.47",
+      "10.1.1.63",
+      "10.1.1.255",
+      "10.1.1.48"
+     ],
+     "correcta": 0,
+     "explicacion": "/28 da bloques de 16: la subred va de .32 a .47, y la difusión es la última: .47."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Recuerda: escribe la tabla de prefijos al empezar el examen y haz las cuentas en el papel.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "Hosts = 2^h − 2 · Bloque = 256 − máscara · Red = bits de host a 0 · Difusión = bits de host a 1"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-complemento-a-dos",
+  "titulo": "Complemento a dos e IEEE 754",
+  "capitulo": "b2-t01",
+  "nivel": "Intermedio",
+  "descripcion": "Representa enteros negativos en complemento a dos y entiende el formato de coma flotante IEEE 754.",
+  "escenas": [
+   {
+    "titulo": "Números con signo",
+    "narracion": "Los ordenadores necesitan representar números negativos. El método universal es el complemento a dos.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Complemento a dos e IEEE 754",
+     "subtitulo": "Enteros con signo y coma flotante"
+    }
+   },
+   {
+    "titulo": "Cómo se calcula",
+    "narracion": "Para obtener el negativo de un número en complemento a dos se invierten todos los bits y se suma uno. Por ejemplo, el cinco en ocho bits es cero cero cero cero cero uno cero uno. Invertido queda uno uno uno uno uno cero uno cero. Sumando uno: uno uno uno uno uno cero uno uno, que es menos cinco.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "+5",
+       "valor": "0000 0101"
+      },
+      {
+       "etiqueta": "Invertir bits (Ca1)",
+       "valor": "1111 1010"
+      },
+      {
+       "etiqueta": "Sumar 1",
+       "valor": "+ 1"
+      },
+      {
+       "etiqueta": "−5 en Ca2",
+       "valor": "1111 1011"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Rango",
+    "narracion": "Con n bits, el complemento a dos representa desde menos dos elevado a n menos uno hasta dos elevado a n menos uno, menos uno. Con ocho bits, de menos ciento veintiocho a ciento veintisiete. Hay un único cero.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Bits",
+      "Mínimo",
+      "Máximo"
+     ],
+     "filas": [
+      [
+       "8",
+       "−128",
+       "+127"
+      ],
+      [
+       "16",
+       "−32.768",
+       "+32.767"
+      ],
+      [
+       "32",
+       "−2.147.483.648",
+       "+2.147.483.647"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Ventajas",
+    "narracion": "La gran ventaja es que la suma y la resta usan el mismo circuito, y no hay dos ceros como en signo y magnitud o en complemento a uno.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "Signo y magnitud / Ca1",
+      "items": [
+       "Dos representaciones del cero",
+       "Resta con circuito distinto"
+      ]
+     },
+     "derecha": {
+      "titulo": "Complemento a dos",
+      "items": [
+       "Un único cero",
+       "Suma y resta con el mismo sumador",
+       "Rango asimétrico: un negativo más"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "IEEE 754",
+    "narracion": "Los números reales se representan en coma flotante según la norma IEEE setecientos cincuenta y cuatro: un bit de signo, un exponente con exceso y una mantisa normalizada con un uno implícito.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Formato",
+      "Signo",
+      "Exponente",
+      "Mantisa",
+      "Exceso"
+     ],
+     "filas": [
+      [
+       "Simple (32 bits)",
+       "1",
+       "8",
+       "23",
+       "127"
+      ],
+      [
+       "Doble (64 bits)",
+       "1",
+       "11",
+       "52",
+       "1023"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Ejemplo de simple precisión",
+    "narracion": "Para representar menos seis coma veinticinco: en binario es uno uno cero coma cero uno, que normalizado es uno coma uno cero cero uno por dos elevado a dos. El signo es uno, el exponente dos más ciento veintisiete, ciento veintinueve, y la mantisa uno cero cero uno seguido de ceros.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Número",
+       "valor": "−6,25"
+      },
+      {
+       "etiqueta": "Binario",
+       "valor": "110,01₂"
+      },
+      {
+       "etiqueta": "Normalizado",
+       "valor": "1,1001 × 2²"
+      },
+      {
+       "etiqueta": "Signo",
+       "valor": "1"
+      },
+      {
+       "etiqueta": "Exponente",
+       "valor": "2 + 127 = 129 = 10000001"
+      },
+      {
+       "etiqueta": "Mantisa",
+       "valor": "1001000…0 (23 bits)"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿Cuál es el rango de un entero de 8 bits en complemento a dos?",
+     "opciones": [
+      "0 a 255",
+      "−127 a +127",
+      "−128 a +127",
+      "−255 a +255"
+     ],
+     "correcta": 2,
+     "explicacion": "Con n bits: de −2^(n−1) a 2^(n−1) − 1. Con 8 bits, de −128 a +127."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Recuerda los pasos y los tamaños de los campos.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "Ca2 = invertir + 1 · Rango 8 bits: −128…+127 · IEEE 754 simple: 1 + 8 + 23 (exceso 127) · Doble: 1 + 11 + 52 (exceso 1023)"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-osi",
+  "titulo": "El modelo OSI y TCP/IP",
+  "capitulo": "b4-t07",
+  "nivel": "Básico",
+  "descripcion": "Las siete capas de OSI, sus funciones, PDU y dispositivos, y su correspondencia con las cuatro capas de TCP/IP.",
+  "escenas": [
+   {
+    "titulo": "El modelo OSI",
+    "narracion": "El modelo OSI de la ISO describe la comunicación entre sistemas en siete capas. Es el lenguaje común de las redes.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Modelo OSI y TCP/IP",
+     "subtitulo": "7 capas frente a 4"
+    }
+   },
+   {
+    "titulo": "Las siete capas",
+    "narracion": "De abajo arriba: física, enlace de datos, red, transporte, sesión, presentación y aplicación. Una regla para recordarlas: fíjate en respuestas tan sencillas para aprobar.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "N.º",
+      "Capa",
+      "Función",
+      "PDU"
+     ],
+     "filas": [
+      [
+       "7",
+       "Aplicación",
+       "Servicios al usuario",
+       "Datos"
+      ],
+      [
+       "6",
+       "Presentación",
+       "Formato, cifrado, compresión",
+       "Datos"
+      ],
+      [
+       "5",
+       "Sesión",
+       "Diálogo y sincronización",
+       "Datos"
+      ],
+      [
+       "4",
+       "Transporte",
+       "Extremo a extremo, puertos",
+       "Segmento"
+      ],
+      [
+       "3",
+       "Red",
+       "IP y encaminamiento",
+       "Paquete"
+      ],
+      [
+       "2",
+       "Enlace",
+       "MAC, tramas, CRC",
+       "Trama"
+      ],
+      [
+       "1",
+       "Física",
+       "Bits por el medio",
+       "Bit"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Dispositivos",
+    "narracion": "Cada dispositivo trabaja en una capa: el concentrador en la física, el conmutador en la de enlace y el router en la de red.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Hub / repetidor",
+       "valor": "Capa 1"
+      },
+      {
+       "etiqueta": "Switch / puente",
+       "valor": "Capa 2 (MAC)"
+      },
+      {
+       "etiqueta": "Router",
+       "valor": "Capa 3 (IP)"
+      },
+      {
+       "etiqueta": "Cortafuegos de aplicación / WAF",
+       "valor": "Capa 7"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Encapsulación",
+    "narracion": "Al bajar por la pila, cada capa añade su cabecera. En el receptor se quitan en orden inverso.",
+    "visual": {
+     "tipo": "mermaid",
+     "codigo": "flowchart TB\n  D[Datos] --> S[Cab. TCP + datos = segmento]\n  S --> P[Cab. IP + segmento = paquete]\n  P --> T[Cab. Ethernet + paquete + FCS = trama]\n  T --> B[Bits]"
+    }
+   },
+   {
+    "titulo": "TCP/IP",
+    "narracion": "La arquitectura TCP/IP, la de Internet, tiene cuatro capas. Sesión y presentación se integran en la capa de aplicación.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "OSI (7)",
+      "items": [
+       "Aplicación, presentación, sesión",
+       "Transporte",
+       "Red",
+       "Enlace y física"
+      ]
+     },
+     "derecha": {
+      "titulo": "TCP/IP (4)",
+      "items": [
+       "Aplicación",
+       "Transporte",
+       "Internet",
+       "Acceso a la red"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Una pregunta típica.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿En qué capa de OSI se realizan el cifrado y la compresión de los datos?",
+     "opciones": [
+      "Sesión",
+      "Presentación",
+      "Transporte",
+      "Aplicación"
+     ],
+     "correcta": 1,
+     "explicacion": "La capa de presentación se ocupa de la representación de los datos: codificación, cifrado y compresión."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Con esto tienes lo esencial.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "Física, Enlace, Red, Transporte, Sesión, Presentación, Aplicación · bits → tramas → paquetes → segmentos · hub 1, switch 2, router 3"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-acid",
+  "titulo": "Transacciones y propiedades ACID",
+  "capitulo": "b2-t05",
+  "nivel": "Básico",
+  "descripcion": "Qué es una transacción, las propiedades ACID, COMMIT y ROLLBACK, y los problemas de concurrencia.",
+  "escenas": [
+   {
+    "titulo": "Transacciones",
+    "narracion": "Una transacción es un conjunto de operaciones que la base de datos trata como una unidad. El ejemplo clásico es una transferencia bancaria.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Transacciones y ACID",
+     "subtitulo": "Todo o nada"
+    }
+   },
+   {
+    "titulo": "El ejemplo",
+    "narracion": "Para transferir cien euros hay que restarlos de una cuenta y sumarlos a otra. Si falla la segunda operación, la primera debe deshacerse.",
+    "visual": {
+     "tipo": "codigo",
+     "lenguaje": "sql",
+     "codigo": "BEGIN;\nUPDATE cuenta SET saldo = saldo - 100 WHERE id = 1;\nUPDATE cuenta SET saldo = saldo + 100 WHERE id = 2;\nCOMMIT;   -- o ROLLBACK si algo falla"
+    }
+   },
+   {
+    "titulo": "Las cuatro propiedades",
+    "narracion": "Las transacciones cumplen las propiedades ACID: atomicidad, consistencia, aislamiento y durabilidad.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Propiedad",
+      "Significado"
+     ],
+     "filas": [
+      [
+       "Atomicidad",
+       "Todo o nada"
+      ],
+      [
+       "Consistencia",
+       "De un estado válido a otro válido (restricciones)"
+      ],
+      [
+       "Aislamiento",
+       "Las transacciones concurrentes no se interfieren"
+      ],
+      [
+       "Durabilidad",
+       "Lo confirmado sobrevive a fallos (registro de transacciones)"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Problemas de concurrencia",
+    "narracion": "Sin aislamiento aparecen tres problemas: la lectura sucia, la lectura no repetible y los fantasmas.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Problema",
+      "Qué ocurre"
+     ],
+     "filas": [
+      [
+       "Lectura sucia",
+       "Se leen datos no confirmados de otra transacción"
+      ],
+      [
+       "Lectura no repetible",
+       "Al releer una fila, otra transacción la ha cambiado"
+      ],
+      [
+       "Fantasma",
+       "Al repetir una consulta aparecen filas nuevas"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Niveles de aislamiento",
+    "narracion": "SQL define cuatro niveles de aislamiento. Cuanto más alto, menos problemas pero menos concurrencia.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Nivel",
+      "Sucia",
+      "No repetible",
+      "Fantasma"
+     ],
+     "filas": [
+      [
+       "READ UNCOMMITTED",
+       "Sí",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "READ COMMITTED",
+       "No",
+       "Sí",
+       "Sí"
+      ],
+      [
+       "REPEATABLE READ",
+       "No",
+       "No",
+       "Sí"
+      ],
+      [
+       "SERIALIZABLE",
+       "No",
+       "No",
+       "No"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿Qué propiedad ACID garantiza que una transacción confirmada no se pierde aunque se caiga el servidor?",
+     "opciones": [
+      "Atomicidad",
+      "Consistencia",
+      "Aislamiento",
+      "Durabilidad"
+     ],
+     "correcta": 3,
+     "explicacion": "La durabilidad se apoya en el registro de transacciones (log), que permite recuperar los cambios confirmados."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Recuerda las siglas y los niveles.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "ACID: Atomicidad, Consistencia, aIslamiento, Durabilidad · COMMIT confirma, ROLLBACK deshace · SERIALIZABLE evita todos los problemas"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-sql-joins",
+  "titulo": "SQL: JOIN, GROUP BY y HAVING",
+  "capitulo": "b3-t03",
+  "nivel": "Intermedio",
+  "descripcion": "Combina tablas con INNER y LEFT JOIN y agrupa resultados con GROUP BY y HAVING.",
+  "escenas": [
+   {
+    "titulo": "Consultas con varias tablas",
+    "narracion": "En esta lección verás cómo combinar tablas y agrupar resultados, lo que más se pregunta de SQL.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "JOIN, GROUP BY y HAVING",
+     "subtitulo": "SQL para el examen"
+    }
+   },
+   {
+    "titulo": "Las tablas",
+    "narracion": "Tenemos empleados y departamentos. Ana y Luis están en Informática, Eva en Jurídico, y Pablo no tiene departamento.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "EMPLEADO",
+      "dep_id"
+     ],
+     "filas": [
+      [
+       "Ana",
+       "1"
+      ],
+      [
+       "Luis",
+       "1"
+      ],
+      [
+       "Eva",
+       "2"
+      ],
+      [
+       "Pablo",
+       "NULL"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "INNER JOIN",
+    "narracion": "INNER JOIN devuelve solo las filas que tienen pareja en ambas tablas. Pablo no aparece, porque no tiene departamento.",
+    "visual": {
+     "tipo": "codigo",
+     "lenguaje": "sql",
+     "codigo": "SELECT e.nombre, d.nombre\nFROM empleado e\nINNER JOIN departamento d ON e.dep_id = d.id;\n-- Ana/Informática, Luis/Informática, Eva/Jurídico"
+    }
+   },
+   {
+    "titulo": "LEFT JOIN",
+    "narracion": "LEFT JOIN conserva todas las filas de la tabla de la izquierda. Pablo aparece con el departamento a nulo.",
+    "visual": {
+     "tipo": "codigo",
+     "lenguaje": "sql",
+     "codigo": "SELECT e.nombre, d.nombre\nFROM empleado e\nLEFT JOIN departamento d ON e.dep_id = d.id;\n-- ... y Pablo/NULL"
+    }
+   },
+   {
+    "titulo": "GROUP BY y HAVING",
+    "narracion": "GROUP BY agrupa las filas y permite usar funciones de agregado como COUNT, SUM o AVG. HAVING filtra los grupos; WHERE filtra las filas antes de agrupar.",
+    "visual": {
+     "tipo": "codigo",
+     "lenguaje": "sql",
+     "codigo": "SELECT dep_id, COUNT(*) AS total\nFROM empleado\nWHERE dep_id IS NOT NULL\nGROUP BY dep_id\nHAVING COUNT(*) > 1;   -- solo el departamento 1"
+    }
+   },
+   {
+    "titulo": "Orden de ejecución",
+    "narracion": "El orden lógico de ejecución explica por qué WHERE no admite funciones de agregado: se ejecuta antes de agrupar.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "1",
+       "valor": "FROM / JOIN"
+      },
+      {
+       "etiqueta": "2",
+       "valor": "WHERE"
+      },
+      {
+       "etiqueta": "3",
+       "valor": "GROUP BY"
+      },
+      {
+       "etiqueta": "4",
+       "valor": "HAVING"
+      },
+      {
+       "etiqueta": "5",
+       "valor": "SELECT"
+      },
+      {
+       "etiqueta": "6",
+       "valor": "ORDER BY"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Una pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿Dónde se filtra por el resultado de COUNT(*)?",
+     "opciones": [
+      "En WHERE",
+      "En HAVING",
+      "En ORDER BY",
+      "En FROM"
+     ],
+     "correcta": 1,
+     "explicacion": "Las condiciones sobre funciones de agregado van en HAVING, después de GROUP BY."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Practica en el laboratorio de SQL.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "INNER: solo coincidencias · LEFT: toda la izquierda · WHERE filtra filas · HAVING filtra grupos · FROM → WHERE → GROUP BY → HAVING → SELECT → ORDER BY"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-normalizacion",
+  "titulo": "Normalización: 1FN, 2FN, 3FN y FNBC",
+  "capitulo": "b3-t01",
+  "nivel": "Intermedio",
+  "descripcion": "Detecta dependencias funcionales y normaliza una tabla paso a paso.",
+  "escenas": [
+   {
+    "titulo": "Normalización",
+    "narracion": "Normalizar es organizar las tablas para eliminar redundancias y anomalías de inserción, borrado y modificación.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Normalización",
+     "subtitulo": "1FN · 2FN · 3FN · FNBC"
+    }
+   },
+   {
+    "titulo": "Dependencia funcional",
+    "narracion": "Decimos que A determina B si a cada valor de A le corresponde un único valor de B. Por ejemplo, el NIF determina el nombre.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "➡️",
+     "texto": "NIF → nombre · cod_postal → municipio · (pedido, producto) → cantidad"
+    }
+   },
+   {
+    "titulo": "Las formas normales",
+    "narracion": "Cada forma normal exige la anterior más una condición.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Forma",
+      "Condición"
+     ],
+     "filas": [
+      [
+       "1FN",
+       "Valores atómicos, sin grupos repetitivos"
+      ],
+      [
+       "2FN",
+       "1FN y sin dependencias parciales de la clave"
+      ],
+      [
+       "3FN",
+       "2FN y sin dependencias transitivas"
+      ],
+      [
+       "FNBC",
+       "Todo determinante es clave candidata"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Ejemplo de 2FN",
+    "narracion": "En la tabla línea de pedido, con clave pedido y producto, el nombre del producto depende solo del producto: es una dependencia parcial. Se lleva a otra tabla.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "Antes (no 2FN)",
+      "items": [
+       "LINEA(pedido, producto, cantidad, nombre_producto)",
+       "producto → nombre_producto"
+      ]
+     },
+     "derecha": {
+      "titulo": "Después",
+      "items": [
+       "LINEA(pedido, producto, cantidad)",
+       "PRODUCTO(producto, nombre_producto)"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "Ejemplo de 3FN",
+    "narracion": "En la tabla empleado, el departamento determina el nombre del departamento: es una dependencia transitiva a través de un atributo no clave.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "Antes (no 3FN)",
+      "items": [
+       "EMPLEADO(nif, nombre, dep, nombre_dep)",
+       "nif → dep → nombre_dep"
+      ]
+     },
+     "derecha": {
+      "titulo": "Después",
+      "items": [
+       "EMPLEADO(nif, nombre, dep)",
+       "DEPARTAMENTO(dep, nombre_dep)"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta tipo supuesto.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "Una tabla con clave simple tiene la dependencia municipio → provincia. ¿Qué forma normal incumple?",
+     "opciones": [
+      "1FN",
+      "2FN",
+      "3FN",
+      "Ninguna"
+     ],
+     "correcta": 2,
+     "explicacion": "Es una dependencia transitiva entre atributos no clave. Con clave simple no puede haber dependencias parciales, así que la 2FN se cumple."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Una frase para recordarlo.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "La clave, toda la clave y nada más que la clave · Parcial → 2FN · Transitiva → 3FN · Determinante no clave → FNBC"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-planificacion",
+  "titulo": "Planificación de procesos: FCFS, SJF y Round Robin",
+  "capitulo": "b2-t04",
+  "nivel": "Intermedio",
+  "descripcion": "Calcula tiempos de espera con los algoritmos de planificación de la CPU.",
+  "escenas": [
+   {
+    "titulo": "Planificación de la CPU",
+    "narracion": "El planificador decide qué proceso usa la CPU en cada momento. Veremos los algoritmos que más se preguntan.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Planificación de procesos",
+     "subtitulo": "FCFS · SJF · SRTF · Round Robin · Prioridades"
+    }
+   },
+   {
+    "titulo": "Estados de un proceso",
+    "narracion": "Un proceso pasa por los estados nuevo, listo, en ejecución, bloqueado y terminado.",
+    "visual": {
+     "tipo": "mermaid",
+     "codigo": "stateDiagram-v2\n  [*] --> Listo\n  Listo --> Ejecucion: planificador\n  Ejecucion --> Listo: fin de quantum\n  Ejecucion --> Bloqueado: espera E/S\n  Bloqueado --> Listo: fin de E/S\n  Ejecucion --> [*]: termina"
+    }
+   },
+   {
+    "titulo": "Los algoritmos",
+    "narracion": "FCFS atiende por orden de llegada. SJF elige el trabajo más corto. Round Robin reparte la CPU en turnos de duración fija llamada quantum.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Algoritmo",
+      "Expulsivo",
+      "Característica"
+     ],
+     "filas": [
+      [
+       "FCFS",
+       "No",
+       "Orden de llegada; efecto convoy"
+      ],
+      [
+       "SJF",
+       "No",
+       "Más corto primero; mínimo tiempo medio de espera"
+      ],
+      [
+       "SRTF",
+       "Sí",
+       "SJF expulsivo: menor tiempo restante"
+      ],
+      [
+       "Round Robin",
+       "Sí",
+       "Turnos de un quantum; tiempo compartido"
+      ],
+      [
+       "Prioridades",
+       "Ambos",
+       "Riesgo de inanición → envejecimiento"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Ejemplo FCFS",
+    "narracion": "Tres procesos llegan a la vez con ráfagas de veinticuatro, tres y tres. Con FCFS esperan cero, veinticuatro y veintisiete: media de diecisiete.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "P1 (24)",
+       "valor": "espera 0"
+      },
+      {
+       "etiqueta": "P2 (3)",
+       "valor": "espera 24"
+      },
+      {
+       "etiqueta": "P3 (3)",
+       "valor": "espera 27"
+      },
+      {
+       "etiqueta": "Media",
+       "valor": "51 / 3 = 17"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Ejemplo SJF",
+    "narracion": "Con SJF se ejecutan primero los cortos: esperan cero, tres y seis. La media baja a tres.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "P2 (3)",
+       "valor": "espera 0"
+      },
+      {
+       "etiqueta": "P3 (3)",
+       "valor": "espera 3"
+      },
+      {
+       "etiqueta": "P1 (24)",
+       "valor": "espera 6"
+      },
+      {
+       "etiqueta": "Media",
+       "valor": "9 / 3 = 3"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿Qué algoritmo minimiza el tiempo medio de espera si se conocen las duraciones?",
+     "opciones": [
+      "FCFS",
+      "SJF",
+      "Round Robin",
+      "LIFO"
+     ],
+     "correcta": 1,
+     "explicacion": "SJF es óptimo en tiempo medio de espera, aunque puede provocar inanición de los procesos largos."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Recuerda las claves.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "FCFS: llegada (convoy) · SJF: óptimo en espera media · Round Robin: quantum, tiempo compartido · Prioridades: inanición, se evita con envejecimiento"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-ens",
+  "titulo": "El Esquema Nacional de Seguridad (ENS)",
+  "capitulo": "b1-t08",
+  "nivel": "Básico",
+  "descripcion": "Ámbito, dimensiones, categorías, roles y conformidad del ENS (RD 311/2022).",
+  "escenas": [
+   {
+    "titulo": "El ENS",
+    "narracion": "El Esquema Nacional de Seguridad, regulado por el Real Decreto trescientos once de dos mil veintidós, fija la política de seguridad de los sistemas del sector público.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Esquema Nacional de Seguridad",
+     "subtitulo": "Real Decreto 311/2022"
+    }
+   },
+   {
+    "titulo": "Dimensiones de seguridad",
+    "narracion": "El ENS valora cinco dimensiones: confidencialidad, integridad, disponibilidad, autenticidad y trazabilidad.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Sigla",
+      "Dimensión",
+      "Pregunta"
+     ],
+     "filas": [
+      [
+       "C",
+       "Confidencialidad",
+       "¿Solo acceden los autorizados?"
+      ],
+      [
+       "I",
+       "Integridad",
+       "¿Se ha modificado sin permiso?"
+      ],
+      [
+       "D",
+       "Disponibilidad",
+       "¿Está accesible cuando se necesita?"
+      ],
+      [
+       "A",
+       "Autenticidad",
+       "¿Es quien dice ser?"
+      ],
+      [
+       "T",
+       "Trazabilidad",
+       "¿Se sabe quién hizo qué?"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Categorías",
+    "narracion": "Cada dimensión se valora como nivel bajo, medio o alto. La categoría del sistema es la del nivel más alto de cualquiera de sus dimensiones: básica, media o alta.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Nivel BAJO en todo",
+       "valor": "Categoría BÁSICA"
+      },
+      {
+       "etiqueta": "Algún nivel MEDIO, ninguno ALTO",
+       "valor": "Categoría MEDIA"
+      },
+      {
+       "etiqueta": "Algún nivel ALTO",
+       "valor": "Categoría ALTA"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Conformidad",
+    "narracion": "Los sistemas de categoría básica pueden autoevaluarse. Los de categoría media y alta necesitan una auditoría, al menos cada dos años, y obtienen una certificación de conformidad.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "BÁSICA",
+      "items": [
+       "Autoevaluación",
+       "Declaración de conformidad"
+      ]
+     },
+     "derecha": {
+      "titulo": "MEDIA y ALTA",
+      "items": [
+       "Auditoría formal (al menos cada 2 años)",
+       "Certificación de conformidad"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "Roles",
+    "narracion": "Hay cuatro roles: responsable de la información, del servicio, de la seguridad y del sistema. El responsable de la seguridad debe ser distinto del responsable del sistema.",
+    "visual": {
+     "tipo": "lista",
+     "items": [
+      "Responsable de la información: decide sus requisitos de seguridad",
+      "Responsable del servicio: decide los del servicio",
+      "Responsable de la seguridad: determina las decisiones de seguridad",
+      "Responsable del sistema: opera el sistema",
+      "Seguridad ≠ sistema (separación de funciones)"
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "Un sistema tiene integridad MEDIA, disponibilidad BAJA y confidencialidad ALTA. ¿Cuál es su categoría?",
+     "opciones": [
+      "BÁSICA",
+      "MEDIA",
+      "ALTA",
+      "No se puede saber"
+     ],
+     "correcta": 2,
+     "explicacion": "La categoría es la del nivel más alto de cualquier dimensión: ALTA."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Lo esencial del ENS.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "RD 311/2022 · C I D A T · BÁSICA / MEDIA / ALTA = nivel máximo · Básica: autoevaluación · Media y alta: auditoría y certificación · Incidentes: CCN-CERT (LUCÍA)"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-constitucion",
+  "titulo": "La Constitución de 1978 en 7 minutos",
+  "capitulo": "b1-t01",
+  "nivel": "Básico",
+  "descripcion": "Estructura, títulos, derechos protegidos y procedimientos de reforma de la Constitución Española.",
+  "escenas": [
+   {
+    "titulo": "La Constitución",
+    "narracion": "La Constitución Española se aprobó en referéndum el seis de diciembre de mil novecientos setenta y ocho y se publicó en el BOE el veintinueve de diciembre.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Constitución Española de 1978",
+     "subtitulo": "Estructura y cifras clave"
+    }
+   },
+   {
+    "titulo": "Estructura",
+    "narracion": "Tiene un preámbulo, un título preliminar, diez títulos y ciento sesenta y nueve artículos, además de disposiciones adicionales, transitorias, una derogatoria y una final.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Título",
+      "Materia"
+     ],
+     "filas": [
+      [
+       "Preliminar",
+       "Principios: Estado social y democrático, Monarquía parlamentaria"
+      ],
+      [
+       "I",
+       "Derechos y deberes fundamentales"
+      ],
+      [
+       "II",
+       "La Corona"
+      ],
+      [
+       "III",
+       "Las Cortes Generales"
+      ],
+      [
+       "IV",
+       "Gobierno y Administración"
+      ],
+      [
+       "V",
+       "Relaciones Gobierno-Cortes"
+      ],
+      [
+       "VI",
+       "Poder Judicial"
+      ],
+      [
+       "VII",
+       "Economía y Hacienda"
+      ],
+      [
+       "VIII",
+       "Organización territorial"
+      ],
+      [
+       "IX",
+       "Tribunal Constitucional"
+      ],
+      [
+       "X",
+       "Reforma constitucional"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Protección de los derechos",
+    "narracion": "Los derechos del artículo catorce y de la sección primera del capítulo segundo, artículos quince a veintinueve, tienen la máxima protección: recurso de amparo ante el Tribunal Constitucional y desarrollo por ley orgánica.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Art. 14",
+       "valor": "Igualdad"
+      },
+      {
+       "etiqueta": "Arts. 15-29",
+       "valor": "Derechos fundamentales y libertades públicas"
+      },
+      {
+       "etiqueta": "Art. 30.2",
+       "valor": "Objeción de conciencia (también amparo)"
+      },
+      {
+       "etiqueta": "Garantías",
+       "valor": "Ley orgánica, amparo, procedimiento preferente y sumario"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Reforma",
+    "narracion": "Hay dos procedimientos. El ordinario del artículo ciento sesenta y siete exige tres quintos de cada cámara. El agravado del ciento sesenta y ocho, para las partes esenciales, exige dos tercios, disolución de las Cortes, ratificación y referéndum obligatorio.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "Art. 167 (ordinario)",
+      "items": [
+       "3/5 de cada Cámara",
+       "Referéndum si lo pide 1/10 de una Cámara"
+      ]
+     },
+     "derecha": {
+      "titulo": "Art. 168 (agravado)",
+      "items": [
+       "Revisión total, Preliminar, arts. 15-29, Título II",
+       "2/3, disolución, nuevas Cortes 2/3",
+       "Referéndum obligatorio"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "Reformas realizadas",
+    "narracion": "Se ha reformado tres veces: en mil novecientos noventa y dos, en dos mil once y en dos mil veinticuatro.",
+    "visual": {
+     "tipo": "lista",
+     "items": [
+      "1992: art. 13.2 (sufragio pasivo de extranjeros en las municipales)",
+      "2011: art. 135 (estabilidad presupuestaria)",
+      "2024: art. 49 (personas con discapacidad)"
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿Qué mayoría exige el procedimiento de reforma del artículo 167?",
+     "opciones": [
+      "Mayoría absoluta",
+      "3/5 de cada Cámara",
+      "2/3 de cada Cámara",
+      "Mayoría simple"
+     ],
+     "correcta": 1,
+     "explicacion": "El art. 167 exige 3/5 de cada Cámara. El 168 exige 2/3."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Las cifras clave.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "169 artículos · 10 títulos + preliminar · Amparo: 14, 15-29 y 30.2 · Reforma: 167 (3/5) y 168 (2/3 + disolución + referéndum) · Reformas: 1992, 2011, 2024"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-rgpd",
+  "titulo": "Protección de datos: RGPD y LOPDGDD",
+  "capitulo": "b1-t07",
+  "nivel": "Básico",
+  "descripcion": "Principios, bases de legitimación, derechos, brechas de seguridad y figuras del RGPD.",
+  "escenas": [
+   {
+    "titulo": "Protección de datos",
+    "narracion": "El Reglamento General de Protección de Datos se aplica en toda la Unión Europea desde el veinticinco de mayo de dos mil dieciocho. En España lo completa la Ley Orgánica tres de dos mil dieciocho.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "RGPD y LOPDGDD",
+     "subtitulo": "Lo que cae en el examen"
+    }
+   },
+   {
+    "titulo": "Principios",
+    "narracion": "El artículo cinco establece los principios del tratamiento. El último, la responsabilidad proactiva, obliga a poder demostrar que se cumplen todos.",
+    "visual": {
+     "tipo": "lista",
+     "items": [
+      "Licitud, lealtad y transparencia",
+      "Limitación de la finalidad",
+      "Minimización de datos",
+      "Exactitud",
+      "Limitación del plazo de conservación",
+      "Integridad y confidencialidad",
+      "Responsabilidad proactiva"
+     ]
+    }
+   },
+   {
+    "titulo": "Derechos",
+    "narracion": "Los interesados tienen los derechos de acceso, rectificación, supresión, limitación, portabilidad y oposición, además de no ser objeto de decisiones automatizadas. Hay que responder en un mes, prorrogable dos más.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Derecho",
+      "Qué permite"
+     ],
+     "filas": [
+      [
+       "Acceso",
+       "Saber qué datos se tratan"
+      ],
+      [
+       "Rectificación",
+       "Corregir datos inexactos"
+      ],
+      [
+       "Supresión (olvido)",
+       "Borrar los datos"
+      ],
+      [
+       "Limitación",
+       "Bloquear su uso temporalmente"
+      ],
+      [
+       "Portabilidad",
+       "Recibirlos en formato estructurado"
+      ],
+      [
+       "Oposición",
+       "Oponerse al tratamiento"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Brechas de seguridad",
+    "narracion": "Ante una brecha, el responsable la notifica a la Agencia Española de Protección de Datos en setenta y dos horas. Si hay alto riesgo, también a los afectados.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Detección",
+       "valor": "Se tiene constancia de la brecha"
+      },
+      {
+       "etiqueta": "≤ 72 horas",
+       "valor": "Notificación a la AEPD"
+      },
+      {
+       "etiqueta": "Si alto riesgo",
+       "valor": "Comunicación a los interesados"
+      },
+      {
+       "etiqueta": "Siempre",
+       "valor": "Documentarla internamente"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Figuras",
+    "narracion": "El responsable decide los fines y medios; el encargado trata los datos por cuenta del responsable; el delegado de protección de datos asesora y supervisa, y es obligatorio en las Administraciones públicas.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "Responsable",
+      "items": [
+       "Decide fines y medios",
+       "Responde del cumplimiento"
+      ]
+     },
+     "derecha": {
+      "titulo": "Encargado y DPD",
+      "items": [
+       "Encargado: trata por cuenta del responsable (contrato)",
+       "DPD: obligatorio en organismos públicos"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿En qué plazo debe notificarse una brecha de seguridad a la AEPD?",
+     "opciones": [
+      "24 horas",
+      "48 horas",
+      "72 horas",
+      "1 mes"
+     ],
+     "correcta": 2,
+     "explicacion": "Art. 33 del RGPD: 72 horas desde que se tenga constancia, salvo que sea improbable un riesgo."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Lo esencial.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "RGPD 2016/679 + LO 3/2018 · 7 principios · Derechos: 1 mes (+2) · Brecha: AEPD en 72 h · DPD obligatorio en el sector público · Consentimiento desde los 14 años"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-raid",
+  "titulo": "RAID y copias de seguridad",
+  "capitulo": "b4-t02",
+  "nivel": "Intermedio",
+  "descripcion": "Niveles RAID, capacidad útil y tolerancia a fallos, tipos de copia, RPO y RTO.",
+  "escenas": [
+   {
+    "titulo": "RAID y copias",
+    "narracion": "RAID protege frente al fallo de un disco, pero no sustituye a las copias de seguridad. Veremos ambos.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "RAID y copias de seguridad",
+     "subtitulo": "Disponibilidad frente a recuperación"
+    }
+   },
+   {
+    "titulo": "Niveles RAID",
+    "narracion": "Los niveles más preguntados son RAID cero, uno, cinco, seis y diez.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Nivel",
+      "Técnica",
+      "Capacidad útil",
+      "Tolera"
+     ],
+     "filas": [
+      [
+       "RAID 0",
+       "Bandas (striping)",
+       "n discos",
+       "0 fallos"
+      ],
+      [
+       "RAID 1",
+       "Espejo",
+       "1 disco",
+       "1 fallo"
+      ],
+      [
+       "RAID 5",
+       "Bandas + paridad distribuida",
+       "n − 1",
+       "1 fallo"
+      ],
+      [
+       "RAID 6",
+       "Doble paridad",
+       "n − 2",
+       "2 fallos"
+      ],
+      [
+       "RAID 10",
+       "Espejos en bandas",
+       "n / 2",
+       "1 por espejo"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Ejemplo de cálculo",
+    "narracion": "Con seis discos de cuatro terabytes: en RAID cinco hay veinte útiles; en RAID seis, dieciséis; en RAID diez, doce.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "RAID 5",
+       "valor": "(6 − 1) × 4 = 20 TB"
+      },
+      {
+       "etiqueta": "RAID 6",
+       "valor": "(6 − 2) × 4 = 16 TB"
+      },
+      {
+       "etiqueta": "RAID 10",
+       "valor": "6 / 2 × 4 = 12 TB"
+      },
+      {
+       "etiqueta": "RAID 0",
+       "valor": "6 × 4 = 24 TB, sin protección"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Tipos de copia",
+    "narracion": "La copia completa guarda todo. La incremental, lo cambiado desde la última copia de cualquier tipo. La diferencial, lo cambiado desde la última completa.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "Incremental",
+      "items": [
+       "Copias pequeñas y rápidas",
+       "Restaurar: completa + TODAS las incrementales"
+      ]
+     },
+     "derecha": {
+      "titulo": "Diferencial",
+      "items": [
+       "Copias que crecen cada día",
+       "Restaurar: completa + la ÚLTIMA diferencial"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "RPO y RTO",
+    "narracion": "El RPO es la cantidad máxima de datos que se puede perder, medida en tiempo. El RTO es el tiempo máximo para recuperar el servicio.",
+    "visual": {
+     "tipo": "lista",
+     "items": [
+      "RPO: ¿cuántos datos puedo perder? → frecuencia de las copias",
+      "RTO: ¿cuánto puedo estar parado? → rapidez de la recuperación",
+      "Regla 3-2-1-1-0: 3 copias, 2 soportes, 1 fuera, 1 inmutable, 0 errores"
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "¿Cuántos discos pueden fallar a la vez en un RAID 6 sin perder datos?",
+     "opciones": [
+      "0",
+      "1",
+      "2",
+      "La mitad"
+     ],
+     "correcta": 2,
+     "explicacion": "La doble paridad de RAID 6 tolera dos fallos simultáneos."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Lo que debes recordar.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "RAID ≠ copia · RAID 5: n−1 (1 fallo) · RAID 6: n−2 (2 fallos) · Incremental: completa + todas · Diferencial: completa + última · RPO = datos, RTO = tiempo"
+    }
+   }
+  ]
+ },
+ {
+  "id": "v-tls",
+  "titulo": "Cómo funciona HTTPS (TLS)",
+  "capitulo": "b4-t08",
+  "nivel": "Intermedio",
+  "descripcion": "El saludo TLS, el cifrado híbrido, los certificados y las versiones seguras.",
+  "escenas": [
+   {
+    "titulo": "HTTPS",
+    "narracion": "HTTPS es HTTP sobre TLS, por el puerto cuatrocientos cuarenta y tres. Aporta confidencialidad, integridad y autenticación del servidor.",
+    "visual": {
+     "tipo": "titulo",
+     "texto": "Cómo funciona HTTPS",
+     "subtitulo": "TLS 1.2 y 1.3"
+    }
+   },
+   {
+    "titulo": "El saludo",
+    "narracion": "En el saludo, el cliente y el servidor negocian los algoritmos, el servidor presenta su certificado y ambos acuerdan una clave de sesión con Diffie-Hellman efímero.",
+    "visual": {
+     "tipo": "mermaid",
+     "codigo": "sequenceDiagram\n  participant C as Cliente\n  participant S as Servidor\n  C->>S: ClientHello (versiones, cifrados, clave ECDHE)\n  S-->>C: ServerHello + certificado + firma\n  Note over C: Valida el certificado\n  Note over C,S: Clave de sesión simétrica\n  C->>S: Datos cifrados (AES-GCM)"
+    }
+   },
+   {
+    "titulo": "Cifrado híbrido",
+    "narracion": "TLS combina lo mejor de los dos mundos: criptografía asimétrica para autenticar y acordar la clave, y simétrica, mucho más rápida, para cifrar los datos.",
+    "visual": {
+     "tipo": "comparacion",
+     "izquierda": {
+      "titulo": "Asimétrica (RSA, ECDSA, ECDHE)",
+      "items": [
+       "Autenticar al servidor",
+       "Acordar la clave de sesión",
+       "Lenta"
+      ]
+     },
+     "derecha": {
+      "titulo": "Simétrica (AES-GCM, ChaCha20)",
+      "items": [
+       "Cifrar todos los datos",
+       "Muy rápida"
+      ]
+     }
+    }
+   },
+   {
+    "titulo": "Validar el certificado",
+    "narracion": "El navegador comprueba que el certificado lo emite una autoridad de confianza, que el nombre coincide con el dominio, que está vigente y que no está revocado.",
+    "visual": {
+     "tipo": "pasos",
+     "pasos": [
+      {
+       "etiqueta": "Cadena",
+       "valor": "Raíz → intermedia → servidor"
+      },
+      {
+       "etiqueta": "Nombre",
+       "valor": "Coincide con el dominio (o SAN, comodín)"
+      },
+      {
+       "etiqueta": "Vigencia",
+       "valor": "No caducado"
+      },
+      {
+       "etiqueta": "Revocación",
+       "valor": "OCSP / CRL"
+      }
+     ]
+    }
+   },
+   {
+    "titulo": "Versiones",
+    "narracion": "SSL y TLS uno cero y uno uno están prohibidos. TLS uno dos es aceptable bien configurado, y TLS uno tres es el recomendado: más rápido y con secreto perfecto hacia adelante obligatorio.",
+    "visual": {
+     "tipo": "tabla",
+     "cabecera": [
+      "Versión",
+      "Estado"
+     ],
+     "filas": [
+      [
+       "SSL 2.0 / 3.0",
+       "Prohibido"
+      ],
+      [
+       "TLS 1.0 / 1.1",
+       "Obsoleto"
+      ],
+      [
+       "TLS 1.2",
+       "Aceptable"
+      ],
+      [
+       "TLS 1.3",
+       "Recomendado"
+      ]
+     ]
+    }
+   },
+   {
+    "titulo": "Comprueba",
+    "narracion": "Pregunta de examen.",
+    "visual": {
+     "tipo": "pregunta",
+     "enunciado": "Tras el saludo TLS, ¿con qué se cifran los datos de la aplicación?",
+     "opciones": [
+      "Con la clave pública del servidor",
+      "Con una clave de sesión simétrica",
+      "Con la clave privada del cliente",
+      "No se cifran"
+     ],
+     "correcta": 1,
+     "explicacion": "Se usa una clave simétrica acordada en el saludo, con AES-GCM o ChaCha20."
+    }
+   },
+   {
+    "titulo": "Resumen",
+    "narracion": "Las ideas clave.",
+    "visual": {
+     "tipo": "destacado",
+     "icono": "🎯",
+     "texto": "HTTPS = HTTP + TLS (443) · Asimétrica para autenticar y acordar clave, simétrica para los datos · TLS 1.3 recomendado · PFS con ECDHE · HSTS obliga a usar HTTPS"
+    }
+   }
+  ]
+ }
 ]

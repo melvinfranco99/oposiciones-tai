@@ -111,9 +111,9 @@ flowchart LR
 
 * **Convocatoria oficial** en el BOE (BOE-A-2026-24839) y las **bases comunes** de los procesos selectivos de la AGE.
 * Web del **Instituto Nacional de Administración Pública (INAP)**, con los exámenes de convocatorias anteriores y sus plantillas de respuestas: **la mejor práctica posible**.
-* **BOE**: textos consolidados de las leyes (Constitución, leyes 39 y 40/2015, LOPDGDD, TREBEP…). Lee siempre la **versión consolidada**.
+* En el **BOE**, los textos consolidados de las leyes (Constitución, leyes 39 y 40/2015, LOPDGDD, TREBEP…). Lee siempre la **versión consolidada**.
 * **Portal de Administración Electrónica (PAe)** del Gobierno de España: servicios comunes, ENS y ENI.
-* **CCN-CERT**: guías CCN-STIC e informes de ciberamenazas.
+* En el **CCN-CERT**, las guías CCN-STIC e informes de ciberamenazas.
 
 > [!CAUTION]
 > Comprueba siempre en el BOE cualquier modificación legislativa posterior a la redacción de este libro: las leyes cambian, y el tribunal pregunta por la normativa **vigente en la fecha de publicación de la convocatoria**.

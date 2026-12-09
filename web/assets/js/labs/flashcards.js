@@ -17,7 +17,7 @@ export async function show(root,{signal}){
     $('#due',root).setAttribute('aria-pressed',String(due));$('#practice',root).setAttribute('aria-pressed',String(!due));
     count.textContent=queue.length+' tarjetas en la sesión';
     if(!c){card.innerHTML=empty('Sesión completada.');return;}
-    card.innerHTML='<h2>'+esc(c.frente)+'</h2><p class="muted">'+esc(c.origen)+'</p><button class="primary" id="reveal">Mostrar respuesta</button><div id="back" hidden><div id="answer"></div><div class="row"><button id="miss">No la recordaba</button><button id="hit">La recordaba</button></div></div>';
+    card.innerHTML='<h2>'+esc(c.frente)+'</h2><p class="muted">'+esc(c.fuente||c.origen)+'</p><button class="primary" id="reveal">Mostrar respuesta</button><div id="back" hidden><div id="answer"></div><div class="row"><button id="miss">No la recordaba</button><button id="hit">La recordaba</button></div></div>';
     $('#reveal',card).onclick=async()=>{
       const answer=$('#answer',card);
       try{await markdown(answer,c.reverso);}catch{answer.textContent=c.reverso;}
