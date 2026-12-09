@@ -5,6 +5,18 @@ Libro completo y web interactiva para preparar la oposición de **Técnico Auxil
 - 📖 **Libro** en Markdown: carpeta [`libro/`](libro/) (se lee directamente en GitHub, con diagramas, tablas y tests de autoevaluación con solución).
 - 🌐 **Web**: https://melvinfranco99.github.io/oposiciones-tai/ con el libro, tests, simulacros con la puntuación real del examen, supuestos prácticos, videolecciones narradas, laboratorios interactivos (SQL, terminal, Git, redes, permisos, RAID, criptografía…), flashcards y seguimiento del progreso. Incluye modo claro y oscuro.
 
+## En cifras
+
+| | |
+|---|---|
+| Temas del programa | 34 (bloques I a IV) + introducción |
+| Supuestos prácticos | 4 (dos de bloques II+III y dos de bloques II+IV), con 25 preguntas cada uno |
+| Preguntas de test con solución explicada | 634 + 100 de supuestos |
+| Diagramas / tablas | 218 / 586 |
+| Tarjetas de memoria (leyes, comandos, puertos, glosario) | 459 |
+| Videolecciones narradas | 13 |
+| Palabras | ~157.000 |
+
 ## Estructura
 
 | Carpeta | Contenido |
